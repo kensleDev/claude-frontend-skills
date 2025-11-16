@@ -7,7 +7,7 @@ A Claude Code skills plugin for creating distinctive, non-generic frontend desig
 The **Distinctive Frontend** skill applies a four-dimensional approach to frontend design:
 
 1. **Typography** - Use extreme font weights (100-200 vs 800-900) and distinctive font pairings
-2. **Color & Theme** - Cohesive color systems based on cultural references (Cyberpunk, Brutalist, Vaporwave, Nordic)
+2. **Color & Theme** - Cohesive color systems based on cultural references (Cyberpunk, Brutalist, Vaporwave, Nordic, Dracula)
 3. **Motion** - Orchestrated page-load animations with staggered reveals
 4. **Backgrounds** - Layered gradients, textures, and atmospheric depth
 
@@ -64,7 +64,7 @@ Make a dashboard with Nordic minimalism theme and smooth animations
 ### Design Patterns
 
 - **Typography Systems**: Pre-configured font pairings with extreme weight contrasts
-- **Theme Templates**: 4+ ready-to-use themes (Cyberpunk, Brutalist, Vaporwave, Nordic)
+- **Theme Templates**: 5+ ready-to-use themes (Cyberpunk, Brutalist, Vaporwave, Nordic, Dracula)
 - **Animation Patterns**: Staggered reveal animations with smooth easing
 - **Background Recipes**: Gradient meshes, noise textures, and grid patterns
 
@@ -103,6 +103,7 @@ Creates interfaces with strong visual identity using:
 - Brutalist (Raw concrete aesthetic)
 - Vaporwave (80s/90s retro)
 - Nordic Minimalism (Nord palette)
+- Dracula (Popular dark theme with vibrant accents)
 
 **Motion Patterns:**
 - Fade-in with translateY

@@ -118,6 +118,19 @@ body, p {
   --text-primary: #eceff4;
   --text-secondary: #d8dee9;
 }
+
+/* Theme 5: Dracula */
+:root {
+  --bg-primary: #282a36;
+  --bg-secondary: #44475a;
+  --accent-1: #ff79c6; /* Pink */
+  --accent-2: #bd93f9; /* Purple */
+  --accent-3: #8be9fd; /* Cyan */
+  --accent-4: #50fa7b; /* Green */
+  --accent-5: #ffb86c; /* Orange */
+  --text-primary: #f8f8f2;
+  --text-secondary: #6272a4;
+}
 ```
 
 ### Application Pattern
